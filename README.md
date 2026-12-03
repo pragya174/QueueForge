@@ -689,6 +689,6 @@ This project is licensed under the [MIT License](LICENSE).
 
 
 
-Built by [Harshgg1](https://github.com/Harshgg1)
+Built by [Pragya](https://github.com/pragya174)
 
 </div>
