@@ -534,8 +534,8 @@ queueforge/
 ### Docker Setup (Recommended)
 
 ```bash
-git clone https://github.com/Harshgg1/Distributed-Job-Processing-Platform.git
-cd Distributed-Job-Processing-Platform
+git clone https://github.com/pragya174/QueueForge.git
+cd QueueForge
 
 docker compose up --build
 ```
@@ -680,14 +680,6 @@ This project demonstrates the following concepts:
 | **Worker Pattern** | Factory pattern for extensible job type handling (IMAGE, PDF, CSV) |
 
 ---
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
----
-
-
 
 Built by [Pragya](https://github.com/pragya174)
 
